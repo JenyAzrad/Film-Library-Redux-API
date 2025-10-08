@@ -1,0 +1,6 @@
+{
+  "title": "Film List",
+  "noFilmsMessage": "No films found.",
+  "addFilm": "Start building your film library by adding your first film!",
+  "noFilmsMatching": "No films matching the current filters."
+}

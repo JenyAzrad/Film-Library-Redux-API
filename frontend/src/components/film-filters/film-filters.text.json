@@ -1,0 +1,11 @@
+{
+  "title": "Filter My Films",
+  "fieldName": "Filter by Name",
+  "placeholderName": "Search by film name...",
+  "fieldAuthor": "Filter by Author",
+  "placeholderAuthor": "Search by film author...",
+  "fieldYear": "Filter by Year",
+  "placeholderYear": "Select year",
+  "fieldFavorites": "Show Favorites Only",
+  "clearBtn": "Clear Filters"
+}

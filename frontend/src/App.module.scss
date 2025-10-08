@@ -1,0 +1,74 @@
+.app {
+  background-color: #282c34;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.appHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  padding: 40px 20px;
+}
+
+.appTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  color: white;
+  margin: 0 0 0.5rem 0;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(45deg, #fff, #f1c40f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.appSubtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  font-weight: 400;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.appFooterText {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 1rem;
+  text-align: center;
+  font-weight: 300;
+}
+
+.appMain {
+  display: grid;
+  grid-template-areas:
+    "form filters"
+    "list list";
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: stretch;
+  justify-items: stretch;
+  @media screen and (max-width: 600px) {
+    grid-template-areas:
+      "form"
+      "filters"
+      "list";
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+.formSection {
+  grid-area: form;
+  width: 100%;
+}
+.filtersSection {
+  grid-area: filters;
+  width: 100%;
+}
+.listSection {
+  grid-area: list;
+  width: 100%;
+}
